@@ -1,0 +1,1 @@
+* [Opinion dynamics: models, extensions and external effects](https://arxiv.org/abs/1605.06326)
